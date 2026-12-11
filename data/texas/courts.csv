@@ -1,0 +1,704 @@
+id,parent,jurisdiction,short_name,full_name,start,end,in_use
+tex,,S,Texas Supreme Court,Texas Supreme Court,1840-01-01,,t
+texag,,SAG,Texas Attorney General Reports,Texas Attorney General Reports,,,t
+texapp,,SA,Court of Appeals of Texas,Court of Appeals of Texas,1891-01-01,,t
+texbizct,,ST,Texas Business Court,Texas Business Court,2023-06-09,,t
+texcommnapp,,SS,Texas Commission of Appeals,Texas Commission of Appeals,1918-01-01,1945-12-31,f
+texcrimapp,,S,Court of Criminal Appeals of Texas,Court of Criminal Appeals of Texas,,,t
+texcrimdistct1,,ST,"Tex. Crim. Dist. Ct., No. 1, Dallas Cty.","Texas Criminal District Court, No. 1, Dallas City",,,f
+texcrimdistct2,,ST,"Tex. Crim. Dist. Ct., No. 2, Dallas Cty.","Texas Criminal District Court, No. 2, Dallas City",,,f
+texcrimdistct3,,ST,"Tex. Crim. Dist. Ct., No. 3, Dallas Cty.","Texas Criminal District Court, No. 3, Dallas City",,,f
+texcrimdistct4,,ST,"Tex. Crim. Dist. Ct., No. 4, Dallas Cty.","Texas Criminal District Court, No. 4, Dallas City",,,f
+texcrimdistct5,,ST,"Tex. Crim. Dist. Ct., No. 5, Dallas Cty.","Texas Criminal District Court, No. 5, Dallas City",,,f
+texcrimdistct6,,ST,"Tex. Crim. Dist. Ct., No. 6, Dallas Cty.","Texas Criminal District Court, No. 6, Dallas City",,,f
+texcrimdistct7,,ST,"Tex. Crim. Dist. Ct., No. 7, Dallas Cty.","Texas Criminal District Court, No. 7, Dallas City",,,f
+texcrimdistct8,,ST,"Tex. Crim. Dist. Ct., Jefferson Cty.","Texas Criminal District Court, Jefferson City",,,f
+texctyct,,ST,Tex. Cty. Ct.,Texas City Court,,,f
+texctyct1,texctyct,ST,"Tex. Cty. Ct., Angelina Cty.","Texas City Court, Angelina City",,,f
+texctyct10,texctyct,ST,"Tex. Cty. Ct., Bexar Cty. Ct. at Law No. 2","Texas City Court, Bexar City Court at Law No. 2",,,f
+texctyct100,texctyct,ST,"Tex. Cty. Ct., Lamar Cty.","Texas City Court, Lamar City",,,f
+texctyct101,texctyct,ST,"Tex. Cty. Ct., Leon Cty.","Texas City Court, Leon City",,,f
+texctyct102,texctyct,ST,"Tex. Cty. Ct., Liberty Cty. Ct. at Law","Texas City Court, Liberty City Court at Law",,,f
+texctyct103,texctyct,ST,"Tex. Cty. Ct., Lubbock Cty. Ct. at Law No. 1","Texas City Court, Lubbock City Court at Law No. 1",,,f
+texctyct104,texctyct,ST,"Tex. Cty. Ct., McCulloch Cty.","Texas City Court, McCulloch City",,,f
+texctyct105,texctyct,ST,"Tex. Cty. Ct., McLennan Cty.","Texas City Court, McLennan City",,,f
+texctyct106,texctyct,ST,"Tex. Cty. Ct., McLennan Cty. Ct. at Law No. 2","Texas City Court, McLennan City Court at Law No. 2",,,f
+texctyct107,texctyct,ST,"Tex. Cty. Ct., Midland Cty.","Texas City Court, Midland City",,,f
+texctyct108,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty.","Texas City Court, Montgomery City",,,f
+texctyct109,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty. Ct. at Law No. 1","Texas City Court, Montgomery City Court at Law No. 1",,,f
+texctyct11,texctyct,ST,"Tex. Cty. Ct., Bexar Cty. Ct. at Law No. 3","Texas City Court, Bexar City Court at Law No. 3",,,f
+texctyct110,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty. Ct. at Law No. 2","Texas City Court, Montgomery City Court at Law No. 2",,,f
+texctyct111,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty. Ct. at Law No. 3","Texas City Court, Montgomery City Court at Law No. 3",,,f
+texctyct112,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty. Ct. at Law No. 4","Texas City Court, Montgomery City Court at Law No. 4",,,f
+texctyct113,texctyct,ST,"Tex. Cty. Ct., Montgomery Cty. Ct. at Law No. 5","Texas City Court, Montgomery City Court at Law No. 5",,,f
+texctyct114,texctyct,ST,"Tex. Cty. Ct., Nacogdoches Cty.","Texas City Court, Nacogdoches City",,,f
+texctyct115,texctyct,ST,"Tex. Cty. Ct., Nueces Cty. Ct. at Law No. 1","Texas City Court, Nueces City Court at Law No. 1",,,f
+texctyct116,texctyct,ST,"Tex. Cty. Ct., Nueces Cty. Ct. at Law No. 2","Texas City Court, Nueces City Court at Law No. 2",,,f
+texctyct117,texctyct,ST,"Tex. Cty. Ct., Nueces Cty. Ct. at Law No. 3","Texas City Court, Nueces City Court at Law No. 3",,,f
+texctyct118,texctyct,ST,"Tex. Cty. Ct., Nueces Cty. Ct. at Law No. 4","Texas City Court, Nueces City Court at Law No. 4",,,f
+texctyct119,texctyct,ST,"Tex. Cty. Ct., Nueces Cty. Ct. at Law No. 5","Texas City Court, Nueces City Court at Law No. 5",,,f
+texctyct12,texctyct,ST,"Tex. Cty. Ct., Bexar Cty. Ct. at Law No. 5","Texas City Court, Bexar City Court at Law No. 5",,,f
+texctyct120,texctyct,ST,"Tex. Cty. Ct., Ochiltree Cty.","Texas City Court, Ochiltree City",,,f
+texctyct121,texctyct,ST,"Tex. Cty. Ct., Orange Cty.","Texas City Court, Orange City",,,f
+texctyct122,texctyct,ST,"Tex. Cty. Ct., Orange Cty. Ct. at Law No. 2","Texas City Court, Orange City Court at Law No. 2",,,f
+texctyct123,texctyct,ST,"Tex. Cty. Ct., Panola Cty.","Texas City Court, Panola City",,,f
+texctyct124,texctyct,ST,"Tex. Cty. Ct., Parker Cty. Ct. at Law No. 1","Texas City Court, Parker City Court at Law No. 1",,,f
+texctyct125,texctyct,ST,"Tex. Cty. Ct., Polk Cty.","Texas City Court, Polk City",,,f
+texctyct126,texctyct,ST,"Tex. Cty. Ct., Polk Cty. Ct. at Law","Texas City Court, Polk City Court at Law",,,f
+texctyct127,texctyct,ST,"Tex. Cty. Ct., Potter Cty.","Texas City Court, Potter City",,,f
+texctyct128,texctyct,ST,"Tex. Cty. Ct., Potter Cty. Ct. at Law No. 1","Texas City Court, Potter City Court at Law No. 1",,,f
+texctyct129,texctyct,ST,"Tex. Cty. Ct., Red River Cty.","Texas City Court, Red River City",,,f
+texctyct13,texctyct,ST,"Tex. Cty. Ct., Bowie Cty. Ct. at Law","Texas City Court, Bowie City Court at Law",,,f
+texctyct130,texctyct,ST,"Tex. Cty. Ct., San Jacinto Cty.","Texas City Court, San Jacinto City",,,f
+texctyct131,texctyct,ST,"Tex. Cty. Ct., San Patricio Cty.","Texas City Court, San Patricio City",,,f
+texctyct132,texctyct,ST,"Tex. Cty. Ct., San Patricio Cty. Ct. at Law","Texas City Court, San Patricio City Court at Law",,,f
+texctyct133,texctyct,ST,"Tex. Cty. Ct., Smith Cty. Ct. at Law No. 2","Texas City Court, Smith City Court at Law No. 2",,,f
+texctyct134,texctyct,ST,"Tex. Cty. Ct., Tarrant Cty.","Texas City Court, Tarrant City",,,f
+texctyct135,texctyct,ST,"Tex. Cty. Ct., Tarrant Cty. Ct. at Law No. 1","Texas City Court, Tarrant City Court at Law No. 1",,,f
+texctyct136,texctyct,ST,"Tex. Cty. Ct., Tarrant Cty. Ct. at Law No. 2","Texas City Court, Tarrant City Court at Law No. 2",,,f
+texctyct137,texctyct,ST,"Tex. Cty. Ct., Tarrant Cty. Ct. at Law No. 3","Texas City Court, Tarrant City Court at Law No. 3",,,f
+texctyct138,texctyct,ST,"Tex. Cty. Ct., Taylor Cty. Ct. at Law No. 2","Texas City Court, Taylor City Court at Law No. 2",,,f
+texctyct139,texctyct,ST,"Tex. Cty. Ct., Travis Cty.","Texas City Court, Travis City",,,f
+texctyct14,texctyct,ST,"Tex. Cty. Ct., Brazoria Cty. Ct. at Law No. 2","Texas City Court, Brazoria City Court at Law No. 2",,,f
+texctyct140,texctyct,ST,"Tex. Cty. Ct., Travis Cty. Ct. at Law No. 1","Texas City Court, Travis City Court at Law No. 1",,,f
+texctyct141,texctyct,ST,"Tex. Cty. Ct., Travis Cty. Ct. at Law No. 2","Texas City Court, Travis City Court at Law No. 2",,,f
+texctyct142,texctyct,ST,"Tex. Cty. Ct., Travis Cty. Ct. at Law No. 3","Texas City Court, Travis City Court at Law No. 3",,,f
+texctyct143,texctyct,ST,"Tex. Cty. Ct., Trinity Cty.","Texas City Court, Trinity City",,,f
+texctyct144,texctyct,ST,"Tex. Cty. Ct., Val Verde Cty. Ct. at Law","Texas City Court, Val Verde City Court at Law",,,f
+texctyct145,texctyct,ST,"Tex. Cty. Ct., Walker Cty. Ct. at Law","Texas City Court, Walker City Court at Law",,,f
+texctyct146,texctyct,ST,"Tex. Cty. Ct., Waller Cty.","Texas City Court, Waller City",,,f
+texctyct147,texctyct,ST,"Tex. Cty. Ct., Waller Cty. Ct. at Law","Texas City Court, Waller City Court at Law",,,f
+texctyct148,texctyct,ST,"Tex. Cty. Ct., Wash. Cty. Ct. at Law","Texas City Court, Wash. City Court at Law",,,f
+texctyct149,texctyct,ST,"Tex. Cty. Ct., Webb Cty. Ct. at Law No. 1","Texas City Court, Webb City Court at Law No. 1",,,f
+texctyct15,texctyct,ST,"Tex. Cty. Ct., Brazoria Cty. Ct. at Law No. 3","Texas City Court, Brazoria City Court at Law No. 3",,,f
+texctyct150,texctyct,ST,"Tex. Cty. Ct., Webb Cty. Ct. at Law No. 2","Texas City Court, Webb City Court at Law No. 2",,,f
+texctyct151,texctyct,ST,"Tex. Cty. Ct., Wichita Cty. Ct. at Law No. 2","Texas City Court, Wichita City Court at Law No. 2",,,f
+texctyct152,texctyct,ST,"Tex. Cty. Ct., Willacy Cty.","Texas City Court, Willacy City",,,f
+texctyct153,texctyct,ST,"Tex. Cty. Ct., Williamson Cty. Ct. at Law No. 1","Texas City Court, Williamson City Court at Law No. 1",,,f
+texctyct154,texctyct,ST,"Tex. Cty. Ct., Williamson Cty. Ct. at Law No. 2","Texas City Court, Williamson City Court at Law No. 2",,,f
+texctyct155,texctyct,ST,"Tex. Cty. Ct., Williamson Cty. Ct. at Law No. 3","Texas City Court, Williamson City Court at Law No. 3",,,f
+texctyct156,texctyct,ST,"Tex. Cty. Ct., Williamson Cty. Ct. at Law No. 4","Texas City Court, Williamson City Court at Law No. 4",,,f
+texctyct157,texctyct,ST,"Tex. Cty. Ct., Young Cty.","Texas City Court, Young City",,,f
+texctyct16,texctyct,ST,"Tex. Cty. Ct., Brazoria Cty. Ct. at Law No. 4","Texas City Court, Brazoria City Court at Law No. 4",,,f
+texctyct17,texctyct,ST,"Tex. Cty. Ct., Brazos Cty. Ct. at Law No. 1","Texas City Court, Brazos City Court at Law No. 1",,,f
+texctyct18,texctyct,ST,"Tex. Cty. Ct., Brazos Cty. Ct. at Law No. 2","Texas City Court, Brazos City Court at Law No. 2",,,f
+texctyct19,texctyct,ST,"Tex. Cty. Ct., Burnet Cty.","Texas City Court, Burnet City",,,f
+texctyct2,texctyct,ST,"Tex. Cty. Ct., Angelina Cty. Ct. at Law No. 1","Texas City Court, Angelina City Court at Law No. 1",,,f
+texctyct20,texctyct,ST,"Tex. Cty. Ct., Burnet Cty. Ct. at Law","Texas City Court, Burnet City Court at Law",,,f
+texctyct21,texctyct,ST,"Tex. Cty. Ct., Caldwell Cty.","Texas City Court, Caldwell City",,,f
+texctyct22,texctyct,ST,"Tex. Cty. Ct., Caldwell Cty. Ct. at Law","Texas City Court, Caldwell City Court at Law",,,f
+texctyct23,texctyct,ST,"Tex. Cty. Ct., Calhoun Cty. Ct. at Law No. 1","Texas City Court, Calhoun City Court at Law No. 1",,,f
+texctyct24,texctyct,ST,"Tex. Cty. Ct., Cameron Cty. Ct. at Law No. 1","Texas City Court, Cameron City Court at Law No. 1",,,f
+texctyct25,texctyct,ST,"Tex. Cty. Ct., Cameron Cty. Ct. at Law No. 2","Texas City Court, Cameron City Court at Law No. 2",,,f
+texctyct26,texctyct,ST,"Tex. Cty. Ct., Cameron Cty. Ct. at Law No. 3","Texas City Court, Cameron City Court at Law No. 3",,,f
+texctyct27,texctyct,ST,"Tex. Cty. Ct., Chambers Cty.","Texas City Court, Chambers City",,,f
+texctyct28,texctyct,ST,"Tex. Cty. Ct., Cherokee Cty. Ct. at Law","Texas City Court, Cherokee City Court at Law",,,f
+texctyct29,texctyct,ST,"Tex. Cty. Ct., Collin Cty. Ct. at Law No. 4","Texas City Court, Collin City Court at Law No. 4",,,f
+texctyct3,texctyct,ST,"Tex. Cty. Ct., Austin Cty.","Texas City Court, Austin City",,,f
+texctyct30,texctyct,ST,"Tex. Cty. Ct., Collin Cty. Ct. at Law No. 5","Texas City Court, Collin City Court at Law No. 5",,,f
+texctyct31,texctyct,ST,"Tex. Cty. Ct., Collin Cty. Ct. at Law No. 6","Texas City Court, Collin City Court at Law No. 6",,,f
+texctyct32,texctyct,ST,"Tex. Cty. Ct., Comal Cty. Ct. at Law No. 1","Texas City Court, Comal City Court at Law No. 1",,,f
+texctyct33,texctyct,ST,"Tex. Cty. Ct., Coryell Cty. Ct. at Law","Texas City Court, Coryell City Court at Law",,,f
+texctyct34,texctyct,ST,"Tex. Cty. Ct., Dallas Cty.","Texas City Court, Dallas City",,,f
+texctyct35,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Ct. at Law No. 1","Texas City Court, Dallas City Court at Law No. 1",,,f
+texctyct36,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Ct. at Law No. 2","Texas City Court, Dallas City Court at Law No. 2",,,f
+texctyct37,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Ct. at Law No. 3","Texas City Court, Dallas City Court at Law No. 3",,,f
+texctyct38,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Ct. at Law No. 4","Texas City Court, Dallas City Court at Law No. 4",,,f
+texctyct39,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Ct. at Law No. 5","Texas City Court, Dallas City Court at Law No. 5",,,f
+texctyct4,texctyct,ST,"Tex. Cty. Ct., Austin Cty. Ct. at Law","Texas City Court, Austin City Court at Law",,,f
+texctyct40,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 1","Texas City Court, Dallas City Criminal Court No. 1",,,f
+texctyct41,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 3","Texas City Court, Dallas City Criminal Court No. 3",,,f
+texctyct42,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 5","Texas City Court, Dallas City Criminal Court No. 5",,,f
+texctyct43,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 6","Texas City Court, Dallas City Criminal Court No. 6",,,f
+texctyct44,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 7","Texas City Court, Dallas City Criminal Court No. 7",,,f
+texctyct45,texctyct,ST,"Tex. Cty. Ct., Dallas Cty. Crim. Ct. No. 10","Texas City Court, Dallas City Criminal Court No. 10",,,f
+texctyct46,texctyct,ST,"Tex. Cty. Ct., Denton Cty. Ct. at Law No. 2","Texas City Court, Denton City Court at Law No. 2",,,f
+texctyct47,texctyct,ST,"Tex. Cty. Ct., Denton Cty. Crim. Ct. No. 1","Texas City Court, Denton City Criminal Court No. 1",,,f
+texctyct48,texctyct,ST,"Tex. Cty. Ct., Denton Cty. Crim. Ct. No. 3","Texas City Court, Denton City Criminal Court No. 3",,,f
+texctyct49,texctyct,ST,"Tex. Cty. Ct., Ector Cty. Ct. at Law No. 2","Texas City Court, Ector City Court at Law No. 2",,,f
+texctyct5,texctyct,ST,"Tex. Cty. Ct., Bastrop Cty.","Texas City Court, Bastrop City",,,f
+texctyct50,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 1","Texas City Court, El Paso City Court at Law No. 1",,,f
+texctyct51,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 2","Texas City Court, El Paso City Court at Law No. 2",,,f
+texctyct52,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 3","Texas City Court, El Paso City Court at Law No. 3",,,f
+texctyct53,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 5","Texas City Court, El Paso City Court at Law No. 5",,,f
+texctyct54,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 6","Texas City Court, El Paso City Court at Law No. 6",,,f
+texctyct55,texctyct,ST,"Tex. Cty. Ct., El Paso Cty. Ct. at Law No. 7","Texas City Court, El Paso City Court at Law No. 7",,,f
+texctyct56,texctyct,ST,"Tex. Cty. Ct., Fort Bend Cty.","Texas City Court, Fort Bend City",,,f
+texctyct57,texctyct,ST,"Tex. Cty. Ct., Fort Bend Cty. Ct. at Law No. 1","Texas City Court, Fort Bend City Court at Law No. 1",,,f
+texctyct58,texctyct,ST,"Tex. Cty. Ct., Fort Bend Cty. Ct. at Law No. 2","Texas City Court, Fort Bend City Court at Law No. 2",,,f
+texctyct59,texctyct,ST,"Tex. Cty. Ct., Fort Bend Cty. Ct. at Law No. 3","Texas City Court, Fort Bend City Court at Law No. 3",,,f
+texctyct6,texctyct,ST,"Tex. Cty. Ct., Bell Cty. Ct. at Law No. 1","Texas City Court, Bell City Court at Law No. 1",,,f
+texctyct60,texctyct,ST,"Tex. Cty. Ct., Fort Bend Cty. Ct. at Law No. 4","Texas City Court, Fort Bend City Court at Law No. 4",,,f
+texctyct61,texctyct,ST,"Tex. Cty. Ct., Franklin Cty.","Texas City Court, Franklin City",,,f
+texctyct62,texctyct,ST,"Tex. Cty. Ct., Galveston Cty.","Texas City Court, Galveston City",,,f
+texctyct63,texctyct,ST,"Tex. Cty. Ct., Galveston Cty. Ct. at Law No. 1","Texas City Court, Galveston City Court at Law No. 1",,,f
+texctyct64,texctyct,ST,"Tex. Cty. Ct., Galveston Cty. Ct. at Law No. 2","Texas City Court, Galveston City Court at Law No. 2",,,f
+texctyct65,texctyct,ST,"Tex. Cty. Ct., Galveston Cty. Ct. at Law No. 3","Texas City Court, Galveston City Court at Law No. 3",,,f
+texctyct66,texctyct,ST,"Tex. Cty. Ct., Grayson Cty. Ct. at Law No. 2","Texas City Court, Grayson City Court at Law No. 2",,,f
+texctyct67,texctyct,ST,"Tex. Cty. Ct., Gregg Cty. Ct. at Law No. 2","Texas City Court, Gregg City Court at Law No. 2",,,f
+texctyct68,texctyct,ST,"Tex. Cty. Ct., Guadalupe Cty.","Texas City Court, Guadalupe City",,,f
+texctyct69,texctyct,ST,"Tex. Cty. Ct., Harris Cty.","Texas City Court, Harris City",,,f
+texctyct7,texctyct,ST,"Tex. Cty. Ct., Bell Cty. Ct. at Law No. 3","Texas City Court, Bell City Court at Law No. 3",,,f
+texctyct70,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Crim. Ct. at Law No. 3","Texas City Court, Harris City Criminal Court at Law No.",,,f
+texctyct71,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Crim. Ct. at Law No. 4","Texas City Court, Harris City Criminal Court at Law No.",,,f
+texctyct72,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Crim. Ct. at Law No. 11","Texas City Court, Harris City Criminal Court at Law No.",,,f
+texctyct73,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Civ. Ct. at Law No. 1","Texas City Court, Harris City Civ. Court at Law No. 1",,,f
+texctyct74,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Civ. Ct. at Law No. 2","Texas City Court, Harris City Civ. Court at Law No. 2",,,f
+texctyct75,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Civ. Ct. at Law No. 3","Texas City Court, Harris City Civ. Court at Law No. 3",,,f
+texctyct76,texctyct,ST,"Tex. Cty. Ct., Harris Cty. Civ. Ct. at Law No. 4","Texas City Court, Harris City Civ. Court at Law No. 4",,,f
+texctyct77,texctyct,ST,"Tex. Cty. Ct., Hays Cty.","Texas City Court, Hays City",,,f
+texctyct78,texctyct,ST,"Tex. Cty. Ct., Henderson Cty.","Texas City Court, Henderson City",,,f
+texctyct79,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 1","Texas City Court, Hidalgo City Court at Law No. 1",,,f
+texctyct8,texctyct,ST,"Tex. Cty. Ct., Bexar Cty.","Texas City Court, Bexar City",,,f
+texctyct80,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 4","Texas City Court, Hidalgo City Court at Law No. 4",,,f
+texctyct81,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 5","Texas City Court, Hidalgo City Court at Law No. 5",,,f
+texctyct82,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 6","Texas City Court, Hidalgo City Court at Law No. 6",,,f
+texctyct83,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 7","Texas City Court, Hidalgo City Court at Law No. 7",,,f
+texctyct84,texctyct,ST,"Tex. Cty. Ct., Hidalgo Cty. Ct. at Law No. 8","Texas City Court, Hidalgo City Court at Law No. 8",,,f
+texctyct85,texctyct,ST,"Tex. Cty. Ct., Hill Cty.","Texas City Court, Hill City",,,f
+texctyct86,texctyct,ST,"Tex. Cty. Ct., Hood Cty.","Texas City Court, Hood City",,,f
+texctyct87,texctyct,ST,"Tex. Cty. Ct., Hopkins Cty.","Texas City Court, Hopkins City",,,f
+texctyct88,texctyct,ST,"Tex. Cty. Ct., Houston Cty.","Texas City Court, Houston City",,,f
+texctyct89,texctyct,ST,"Tex. Cty. Ct., Howard Cty.","Texas City Court, Howard City",,,f
+texctyct9,texctyct,ST,"Tex. Cty. Ct., Bexar Cty. Ct. at Law No. 1","Texas City Court, Bexar City Court at Law No. 1",,,f
+texctyct90,texctyct,ST,"Tex. Cty. Ct., Jasper Cty.","Texas City Court, Jasper City",,,f
+texctyct91,texctyct,ST,"Tex. Cty. Ct., Jefferson Cty.","Texas City Court, Jefferson City",,,f
+texctyct92,texctyct,ST,"Tex. Cty. Ct., Jefferson Cty. Ct. at Law No. 1","Texas City Court, Jefferson City Court at Law No. 1",,,f
+texctyct93,texctyct,ST,"Tex. Cty. Ct., Jefferson Cty. Ct. at Law No. 2","Texas City Court, Jefferson City Court at Law No. 2",,,f
+texctyct94,texctyct,ST,"Tex. Cty. Ct., Karnes Cty.","Texas City Court, Karnes City",,,f
+texctyct95,texctyct,ST,"Tex. Cty. Ct., Kaufman Cty. Ct. at Law No. 2","Texas City Court, Kaufman City Court at Law No. 2",,,f
+texctyct96,texctyct,ST,"Tex. Cty. Ct., Kendall Cty.","Texas City Court, Kendall City",,,f
+texctyct97,texctyct,ST,"Tex. Cty. Ct., Kerr Cty.","Texas City Court, Kerr City",,,f
+texctyct98,texctyct,ST,"Tex. Cty. Ct., Kerr Cty. Ct. at Law","Texas City Court, Kerr City Court at Law",,,f
+texctyct99,texctyct,ST,"Tex. Cty. Ct., Kleberg Cty.","Texas City Court, Kleberg City",,,f
+texdistct,,ST,Tex. Dist. Ct.,Texas District Court,,,f
+texdistct1,texdistct,ST,Tex. 1st Jud. Dist. Ct.,Texas 1st Judicial District Court,,,f
+texdistct10,texdistct,ST,Tex. 9th Jud. Dist. Ct.,Texas 9th Judicial District Court,,,f
+texdistct100,texdistct,ST,Tex. 99th Jud. Dist. Ct.,Texas 99th Judicial District Court,,,f
+texdistct101,texdistct,ST,Tex. 100th Jud. Dist. Ct.,Texas 100th Judicial District Court,,,f
+texdistct102,texdistct,ST,Tex. 101st Jud. Dist. Ct.,Texas 101st Judicial District Court,,,f
+texdistct103,texdistct,ST,Tex. 102nd Jud. Dist. Ct.,Texas 102nd Judicial District Court,,,f
+texdistct104,texdistct,ST,Tex. 103rd Jud. Dist. Ct.,Texas 103rd Judicial District Court,,,f
+texdistct105,texdistct,ST,Tex. 104th Jud. Dist. Ct.,Texas 104th Judicial District Court,,,f
+texdistct106,texdistct,ST,Tex. 105th Jud. Dist. Ct.,Texas 105th Judicial District Court,,,f
+texdistct107,texdistct,ST,Tex. 106th Jud. Dist. Ct.,Texas 106th Judicial District Court,,,f
+texdistct108,texdistct,ST,Tex. 107th Jud. Dist. Ct.,Texas 107th Judicial District Court,,,f
+texdistct109,texdistct,ST,Tex. 108th Jud. Dist. Ct.,Texas 108th Judicial District Court,,,f
+texdistct11,texdistct,ST,Tex. 10th Jud. Dist. Ct.,Texas 10th Judicial District Court,,,f
+texdistct110,texdistct,ST,Tex. 109th Jud. Dist. Ct.,Texas 109th Judicial District Court,,,f
+texdistct111,texdistct,ST,Tex. 110th Jud. Dist. Ct.,Texas 110th Judicial District Court,,,f
+texdistct112,texdistct,ST,Tex. 111th Jud. Dist. Ct.,Texas 111th Judicial District Court,,,f
+texdistct113,texdistct,ST,Tex. 112th Jud. Dist. Ct.,Texas 112th Judicial District Court,,,f
+texdistct114,texdistct,ST,Tex. 113th Jud. Dist. Ct.,Texas 113th Judicial District Court,,,f
+texdistct115,texdistct,ST,Tex. 114th Jud. Dist. Ct.,Texas 114th Judicial District Court,,,f
+texdistct116,texdistct,ST,Tex. 115th Jud. Dist. Ct.,Texas 115th Judicial District Court,,,f
+texdistct117,texdistct,ST,Tex. 116th Jud. Dist. Ct.,Texas 116th Judicial District Court,,,f
+texdistct118,texdistct,ST,Tex. 117th Jud. Dist. Ct.,Texas 117th Judicial District Court,,,f
+texdistct119,texdistct,ST,Tex. 118th Jud. Dist. Ct.,Texas 118th Judicial District Court,,,f
+texdistct12,texdistct,ST,Tex. 11th Jud. Dist. Ct.,Texas 11th Judicial District Court,,,f
+texdistct120,texdistct,ST,Tex. 119th Jud. Dist. Ct.,Texas 119th Judicial District Court,,,f
+texdistct121,texdistct,ST,Tex. 120th Jud. Dist. Ct.,Texas 120th Judicial District Court,,,f
+texdistct122,texdistct,ST,Tex. 121st Jud. Dist. Ct.,Texas 121st Judicial District Court,,,f
+texdistct123,texdistct,ST,Tex. 122nd Jud. Dist. Ct.,Texas 122nd Judicial District Court,,,f
+texdistct124,texdistct,ST,Tex. 123rd Jud. Dist. Ct.,Texas 123rd Judicial District Court,,,f
+texdistct125,texdistct,ST,Tex. 124th Jud. Dist. Ct.,Texas 124th Judicial District Court,,,f
+texdistct126,texdistct,ST,Tex. 125th Jud. Dist. Ct.,Texas 125th Judicial District Court,,,f
+texdistct127,texdistct,ST,Tex. 126th Jud. Dist. Ct.,Texas 126th Judicial District Court,,,f
+texdistct128,texdistct,ST,Tex. 127th Jud. Dist. Ct.,Texas 127th Judicial District Court,,,f
+texdistct129,texdistct,ST,Tex. 128th Jud. Dist. Ct.,Texas 128th Judicial District Court,,,f
+texdistct13,texdistct,ST,Tex. 12th Jud. Dist. Ct.,Texas 12th Judicial District Court,,,f
+texdistct130,texdistct,ST,Tex. 129th Jud. Dist. Ct.,Texas 129th Judicial District Court,,,f
+texdistct131,texdistct,ST,Tex. 130th Jud. Dist. Ct.,Texas 130th Judicial District Court,,,f
+texdistct132,texdistct,ST,Tex. 131st Jud. Dist. Ct.,Texas 131st Judicial District Court,,,f
+texdistct133,texdistct,ST,Tex. 132nd Jud. Dist. Ct.,Texas 132nd Judicial District Court,,,f
+texdistct134,texdistct,ST,Tex. 133rd Jud. Dist. Ct.,Texas 133rd Judicial District Court,,,f
+texdistct135,texdistct,ST,Tex. 134th Jud. Dist. Ct.,Texas 134th Judicial District Court,,,f
+texdistct136,texdistct,ST,Tex. 135th Jud. Dist. Ct.,Texas 135th Judicial District Court,,,f
+texdistct137,texdistct,ST,Tex. 136th Jud. Dist. Ct.,Texas 136th Judicial District Court,,,f
+texdistct138,texdistct,ST,Tex. 137th Jud. Dist. Ct.,Texas 137th Judicial District Court,,,f
+texdistct139,texdistct,ST,Tex. 138th Jud. Dist. Ct.,Texas 138th Judicial District Court,,,f
+texdistct14,texdistct,ST,Tex. 13th Jud. Dist. Ct.,Texas 13th Judicial District Court,,,f
+texdistct140,texdistct,ST,Tex. 139th Jud. Dist. Ct.,Texas 139th Judicial District Court,,,f
+texdistct141,texdistct,ST,Tex. 140th Jud. Dist. Ct.,Texas 140th Judicial District Court,,,f
+texdistct142,texdistct,ST,Tex. 141st Jud. Dist. Ct.,Texas 141st Judicial District Court,,,f
+texdistct143,texdistct,ST,Tex. 142nd Jud. Dist. Ct.,Texas 142nd Judicial District Court,,,f
+texdistct144,texdistct,ST,Tex. 143rd Jud. Dist. Ct.,Texas 143rd Judicial District Court,,,f
+texdistct145,texdistct,ST,Tex. 144th Jud. Dist. Ct.,Texas 144th Judicial District Court,,,f
+texdistct146,texdistct,ST,Tex. 145th Jud. Dist. Ct.,Texas 145th Judicial District Court,,,f
+texdistct147,texdistct,ST,Tex. 146th Jud. Dist. Ct.,Texas 146th Judicial District Court,,,f
+texdistct148,texdistct,ST,Tex. 147th Jud. Dist. Ct.,Texas 147th Judicial District Court,,,f
+texdistct149,texdistct,ST,Tex. 148th Jud. Dist. Ct.,Texas 148th Judicial District Court,,,f
+texdistct15,texdistct,ST,Tex. 14th Jud. Dist. Ct.,Texas 14th Judicial District Court,,,f
+texdistct150,texdistct,ST,Tex. 149th Jud. Dist. Ct.,Texas 149th Judicial District Court,,,f
+texdistct151,texdistct,ST,Tex. 150th Jud. Dist. Ct.,Texas 150th Judicial District Court,,,f
+texdistct152,texdistct,ST,Tex. 151st Jud. Dist. Ct.,Texas 151st Judicial District Court,,,f
+texdistct153,texdistct,ST,Tex. 152nd Jud. Dist. Ct.,Texas 152nd Judicial District Court,,,f
+texdistct154,texdistct,ST,Tex. 153rd Jud. Dist. Ct.,Texas 153rd Judicial District Court,,,f
+texdistct155,texdistct,ST,Tex. 154th Jud. Dist. Ct.,Texas 154th Judicial District Court,,,f
+texdistct156,texdistct,ST,Tex. 155th Jud. Dist. Ct.,Texas 155th Judicial District Court,,,f
+texdistct157,texdistct,ST,Tex. 156th Jud. Dist. Ct.,Texas 156th Judicial District Court,,,f
+texdistct158,texdistct,ST,Tex. 157th Jud. Dist. Ct.,Texas 157th Judicial District Court,,,f
+texdistct159,texdistct,ST,Tex. 158th Jud. Dist. Ct.,Texas 158th Judicial District Court,,,f
+texdistct16,texdistct,ST,Tex. 15th Jud. Dist. Ct.,Texas 15th Judicial District Court,,,f
+texdistct160,texdistct,ST,Tex. 159th Jud. Dist. Ct.,Texas 159th Judicial District Court,,,f
+texdistct161,texdistct,ST,Tex. 160th Jud. Dist. Ct.,Texas 160th Judicial District Court,,,f
+texdistct162,texdistct,ST,Tex. 161st Jud. Dist. Ct.,Texas 161st Judicial District Court,,,f
+texdistct163,texdistct,ST,Tex. 162nd Jud. Dist. Ct.,Texas 162nd Judicial District Court,,,f
+texdistct164,texdistct,ST,Tex. 163rd Jud. Dist. Ct.,Texas 163rd Judicial District Court,,,f
+texdistct165,texdistct,ST,Tex. 164th Jud. Dist. Ct.,Texas 164th Judicial District Court,,,f
+texdistct166,texdistct,ST,Tex. 165th Jud. Dist. Ct.,Texas 165th Judicial District Court,,,f
+texdistct167,texdistct,ST,Tex. 166th Jud. Dist. Ct.,Texas 166th Judicial District Court,,,f
+texdistct168,texdistct,ST,Tex. 167th Jud. Dist. Ct.,Texas 167th Judicial District Court,,,f
+texdistct169,texdistct,ST,Tex. 168th Jud. Dist. Ct.,Texas 168th Judicial District Court,,,f
+texdistct17,texdistct,ST,Tex. 16th Jud. Dist. Ct.,Texas 16th Judicial District Court,,,f
+texdistct170,texdistct,ST,Tex. 169th Jud. Dist. Ct.,Texas 169th Judicial District Court,,,f
+texdistct171,texdistct,ST,Tex. 170th Jud. Dist. Ct.,Texas 170th Judicial District Court,,,f
+texdistct172,texdistct,ST,Tex. 171st Jud. Dist. Ct.,Texas 171st Judicial District Court,,,f
+texdistct173,texdistct,ST,Tex. 172nd Jud. Dist. Ct.,Texas 172nd Judicial District Court,,,f
+texdistct174,texdistct,ST,Tex. 173rd Jud. Dist. Ct.,Texas 173rd Judicial District Court,,,f
+texdistct175,texdistct,ST,Tex. 174th Jud. Dist. Ct.,Texas 174th Judicial District Court,,,f
+texdistct176,texdistct,ST,Tex. 175th Jud. Dist. Ct.,Texas 175th Judicial District Court,,,f
+texdistct177,texdistct,ST,Tex. 176th Jud. Dist. Ct.,Texas 176th Judicial District Court,,,f
+texdistct178,texdistct,ST,Tex. 177th Jud. Dist. Ct.,Texas 177th Judicial District Court,,,f
+texdistct179,texdistct,ST,Tex. 178th Jud. Dist. Ct.,Texas 178th Judicial District Court,,,f
+texdistct18,texdistct,ST,Tex. 17th Jud. Dist. Ct.,Texas 17th Judicial District Court,,,f
+texdistct180,texdistct,ST,Tex. 179th Jud. Dist. Ct.,Texas 179th Judicial District Court,,,f
+texdistct181,texdistct,ST,Tex. 180th Jud. Dist. Ct.,Texas 180th Judicial District Court,,,f
+texdistct182,texdistct,ST,Tex. 181st Jud. Dist. Ct.,Texas 181st Judicial District Court,,,f
+texdistct183,texdistct,ST,Tex. 182nd Jud. Dist. Ct.,Texas 182nd Judicial District Court,,,f
+texdistct184,texdistct,ST,Tex. 183rd Jud. Dist. Ct.,Texas 183rd Judicial District Court,,,f
+texdistct185,texdistct,ST,Tex. 184th Jud. Dist. Ct.,Texas 184th Judicial District Court,,,f
+texdistct186,texdistct,ST,Tex. 185th Jud. Dist. Ct.,Texas 185th Judicial District Court,,,f
+texdistct187,texdistct,ST,Tex. 186th Jud. Dist. Ct.,Texas 186th Judicial District Court,,,f
+texdistct188,texdistct,ST,Tex. 187th Jud. Dist. Ct.,Texas 187th Judicial District Court,,,f
+texdistct189,texdistct,ST,Tex. 188th Jud. Dist. Ct.,Texas 188th Judicial District Court,,,f
+texdistct19,texdistct,ST,Tex. 18th Jud. Dist. Ct.,Texas 18th Judicial District Court,,,f
+texdistct190,texdistct,ST,Tex. 189th Jud. Dist. Ct.,Texas 189th Judicial District Court,,,f
+texdistct191,texdistct,ST,Tex. 190th Jud. Dist. Ct.,Texas 190th Judicial District Court,,,f
+texdistct192,texdistct,ST,Tex. 191st Jud. Dist. Ct.,Texas 191st Judicial District Court,,,f
+texdistct193,texdistct,ST,Tex. 192nd Jud. Dist. Ct.,Texas 192nd Judicial District Court,,,f
+texdistct194,texdistct,ST,Tex. 193rd Jud. Dist. Ct.,Texas 193rd Judicial District Court,,,f
+texdistct195,texdistct,ST,Tex. 194th Jud. Dist. Ct.,Texas 194th Judicial District Court,,,f
+texdistct196,texdistct,ST,Tex. 195th Jud. Dist. Ct.,Texas 195th Judicial District Court,,,f
+texdistct197,texdistct,ST,Tex. 196th Jud. Dist. Ct.,Texas 196th Judicial District Court,,,f
+texdistct198,texdistct,ST,Tex. 197th Jud. Dist. Ct.,Texas 197th Judicial District Court,,,f
+texdistct199,texdistct,ST,Tex. 198th Jud. Dist. Ct.,Texas 198th Judicial District Court,,,f
+texdistct2,texdistct,ST,Tex. 1A Jud. Dist. Ct.,Texas 1A Judicial District Court,,,f
+texdistct20,texdistct,ST,Tex. 19th Jud. Dist. Ct.,Texas 19th Judicial District Court,,,f
+texdistct200,texdistct,ST,Tex. 199th Jud. Dist. Ct.,Texas 199th Judicial District Court,,,f
+texdistct201,texdistct,ST,Tex. 200th Jud. Dist. Ct.,Texas 200th Judicial District Court,,,f
+texdistct202,texdistct,ST,Tex. 201st Jud. Dist. Ct.,Texas 201st Judicial District Court,,,f
+texdistct203,texdistct,ST,Tex. 202nd Jud. Dist. Ct.,Texas 202nd Judicial District Court,,,f
+texdistct204,texdistct,ST,Tex. 203rd Jud. Dist. Ct.,Texas 203rd Judicial District Court,,,f
+texdistct205,texdistct,ST,Tex. 204th Jud. Dist. Ct.,Texas 204th Judicial District Court,,,f
+texdistct206,texdistct,ST,Tex. 205th Jud. Dist. Ct.,Texas 205th Judicial District Court,,,f
+texdistct207,texdistct,ST,Tex. 206th Jud. Dist. Ct.,Texas 206th Judicial District Court,,,f
+texdistct208,texdistct,ST,Tex. 207th Jud. Dist. Ct.,Texas 207th Judicial District Court,,,f
+texdistct209,texdistct,ST,Tex. 208th Jud. Dist. Ct.,Texas 208th Judicial District Court,,,f
+texdistct21,texdistct,ST,Tex. 20th Jud. Dist. Ct.,Texas 20th Judicial District Court,,,f
+texdistct210,texdistct,ST,Tex. 209th Jud. Dist. Ct.,Texas 209th Judicial District Court,,,f
+texdistct211,texdistct,ST,Tex. 210th Jud. Dist. Ct.,Texas 210th Judicial District Court,,,f
+texdistct212,texdistct,ST,Tex. 211th Jud. Dist. Ct.,Texas 211th Judicial District Court,,,f
+texdistct213,texdistct,ST,Tex. 212th Jud. Dist. Ct.,Texas 212th Judicial District Court,,,f
+texdistct214,texdistct,ST,Tex. 213th Jud. Dist. Ct.,Texas 213th Judicial District Court,,,f
+texdistct215,texdistct,ST,Tex. 214th Jud. Dist. Ct.,Texas 214th Judicial District Court,,,f
+texdistct216,texdistct,ST,Tex. 215th Jud. Dist. Ct.,Texas 215th Judicial District Court,,,f
+texdistct217,texdistct,ST,Tex. 216th Jud. Dist. Ct.,Texas 216th Judicial District Court,,,f
+texdistct218,texdistct,ST,Tex. 217th Jud. Dist. Ct.,Texas 217th Judicial District Court,,,f
+texdistct219,texdistct,ST,Tex. 218th Jud. Dist. Ct.,Texas 218th Judicial District Court,,,f
+texdistct22,texdistct,ST,Tex. 21st Jud. Dist. Ct.,Texas 21st Judicial District Court,,,f
+texdistct220,texdistct,ST,Tex. 219th Jud. Dist. Ct.,Texas 219th Judicial District Court,,,f
+texdistct221,texdistct,ST,Tex. 220th Jud. Dist. Ct.,Texas 220th Judicial District Court,,,f
+texdistct222,texdistct,ST,Tex. 221st Jud. Dist. Ct.,Texas 221st Judicial District Court,,,f
+texdistct223,texdistct,ST,Tex. 222nd Jud. Dist. Ct.,Texas 222nd Judicial District Court,,,f
+texdistct224,texdistct,ST,Tex. 223rd Jud. Dist. Ct.,Texas 223rd Judicial District Court,,,f
+texdistct225,texdistct,ST,Tex. 224th Jud. Dist. Ct.,Texas 224th Judicial District Court,,,f
+texdistct226,texdistct,ST,Tex. 225th Jud. Dist. Ct.,Texas 225th Judicial District Court,,,f
+texdistct227,texdistct,ST,Tex. 226th Jud. Dist. Ct.,Texas 226th Judicial District Court,,,f
+texdistct228,texdistct,ST,Tex. 227th Jud. Dist. Ct.,Texas 227th Judicial District Court,,,f
+texdistct229,texdistct,ST,Tex. 228th Jud. Dist. Ct.,Texas 228th Judicial District Court,,,f
+texdistct23,texdistct,ST,Tex. 22nd Jud. Dist. Ct.,Texas 22nd Judicial District Court,,,f
+texdistct230,texdistct,ST,Tex. 229th Jud. Dist. Ct.,Texas 229th Judicial District Court,,,f
+texdistct231,texdistct,ST,Tex. 230th Jud. Dist. Ct.,Texas 230th Judicial District Court,,,f
+texdistct232,texdistct,ST,Tex. 231st Jud. Dist. Ct.,Texas 231st Judicial District Court,,,f
+texdistct233,texdistct,ST,Tex. 232nd Jud. Dist. Ct.,Texas 232nd Judicial District Court,,,f
+texdistct234,texdistct,ST,Tex. 233rd Jud. Dist. Ct.,Texas 233rd Judicial District Court,,,f
+texdistct235,texdistct,ST,Tex. 234th Jud. Dist. Ct.,Texas 234th Judicial District Court,,,f
+texdistct236,texdistct,ST,Tex. 235th Jud. Dist. Ct.,Texas 235th Judicial District Court,,,f
+texdistct237,texdistct,ST,Tex. 236th Jud. Dist. Ct.,Texas 236th Judicial District Court,,,f
+texdistct238,texdistct,ST,Tex. 237th Jud. Dist. Ct.,Texas 237th Judicial District Court,,,f
+texdistct239,texdistct,ST,Tex. 238th Jud. Dist. Ct.,Texas 238th Judicial District Court,,,f
+texdistct24,texdistct,ST,Tex. 23rd Jud. Dist. Ct.,Texas 23rd Judicial District Court,,,f
+texdistct240,texdistct,ST,Tex. 239th Jud. Dist. Ct.,Texas 239th Judicial District Court,,,f
+texdistct241,texdistct,ST,Tex. 240th Jud. Dist. Ct.,Texas 240th Judicial District Court,,,f
+texdistct242,texdistct,ST,Tex. 241st Jud. Dist. Ct.,Texas 241st Judicial District Court,,,f
+texdistct243,texdistct,ST,Tex. 242nd Jud. Dist. Ct.,Texas 242nd Judicial District Court,,,f
+texdistct244,texdistct,ST,Tex. 243rd Jud. Dist. Ct.,Texas 243rd Judicial District Court,,,f
+texdistct245,texdistct,ST,Tex. 244th Jud. Dist. Ct.,Texas 244th Judicial District Court,,,f
+texdistct246,texdistct,ST,Tex. 245th Jud. Dist. Ct.,Texas 245th Judicial District Court,,,f
+texdistct247,texdistct,ST,Tex. 246th Jud. Dist. Ct.,Texas 246th Judicial District Court,,,f
+texdistct248,texdistct,ST,Tex. 247th Jud. Dist. Ct.,Texas 247th Judicial District Court,,,f
+texdistct249,texdistct,ST,Tex. 248th Jud. Dist. Ct.,Texas 248th Judicial District Court,,,f
+texdistct25,texdistct,ST,Tex. 24th Jud. Dist. Ct.,Texas 24th Judicial District Court,,,f
+texdistct250,texdistct,ST,Tex. 249th Jud. Dist. Ct.,Texas 249th Judicial District Court,,,f
+texdistct251,texdistct,ST,Tex. 250th Jud. Dist. Ct.,Texas 250th Judicial District Court,,,f
+texdistct252,texdistct,ST,Tex. 251st Jud. Dist. Ct.,Texas 251st Judicial District Court,,,f
+texdistct253,texdistct,ST,Tex. 252nd Jud. Dist. Ct.,Texas 252nd Judicial District Court,,,f
+texdistct254,texdistct,ST,Tex. 253rd Jud. Dist. Ct.,Texas 253rd Judicial District Court,,,f
+texdistct255,texdistct,ST,Tex. 254th Jud. Dist. Ct.,Texas 254th Judicial District Court,,,f
+texdistct256,texdistct,ST,Tex. 255th Jud. Dist. Ct.,Texas 255th Judicial District Court,,,f
+texdistct257,texdistct,ST,Tex. 256th Jud. Dist. Ct.,Texas 256th Judicial District Court,,,f
+texdistct258,texdistct,ST,Tex. 257th Jud. Dist. Ct.,Texas 257th Judicial District Court,,,f
+texdistct259,texdistct,ST,Tex. 258th Jud. Dist. Ct.,Texas 258th Judicial District Court,,,f
+texdistct26,texdistct,ST,Tex. 25th Jud. Dist. Ct.,Texas 25th Judicial District Court,,,f
+texdistct260,texdistct,ST,Tex. 259th Jud. Dist. Ct.,Texas 259th Judicial District Court,,,f
+texdistct261,texdistct,ST,Tex. 260th Jud. Dist. Ct.,Texas 260th Judicial District Court,,,f
+texdistct262,texdistct,ST,Tex. 261st Jud. Dist. Ct.,Texas 261st Judicial District Court,,,f
+texdistct263,texdistct,ST,Tex. 262nd Jud. Dist. Ct.,Texas 262nd Judicial District Court,,,f
+texdistct264,texdistct,ST,Tex. 263rd Jud. Dist. Ct.,Texas 263rd Judicial District Court,,,f
+texdistct265,texdistct,ST,Tex. 264th Jud. Dist. Ct.,Texas 264th Judicial District Court,,,f
+texdistct266,texdistct,ST,Tex. 265th Jud. Dist. Ct.,Texas 265th Judicial District Court,,,f
+texdistct267,texdistct,ST,Tex. 266th Jud. Dist. Ct.,Texas 266th Judicial District Court,,,f
+texdistct268,texdistct,ST,Tex. 267th Jud. Dist. Ct.,Texas 267th Judicial District Court,,,f
+texdistct269,texdistct,ST,Tex. 268th Jud. Dist. Ct.,Texas 268th Judicial District Court,,,f
+texdistct27,texdistct,ST,Tex. 26th Jud. Dist. Ct.,Texas 26th Judicial District Court,,,f
+texdistct270,texdistct,ST,Tex. 269th Jud. Dist. Ct.,Texas 269th Judicial District Court,,,f
+texdistct271,texdistct,ST,Tex. 270th Jud. Dist. Ct.,Texas 270th Judicial District Court,,,f
+texdistct272,texdistct,ST,Tex. 271st Jud. Dist. Ct.,Texas 271st Judicial District Court,,,f
+texdistct273,texdistct,ST,Tex. 272nd Jud. Dist. Ct.,Texas 272nd Judicial District Court,,,f
+texdistct274,texdistct,ST,Tex. 273rd Jud. Dist. Ct.,Texas 273rd Judicial District Court,,,f
+texdistct275,texdistct,ST,Tex. 274th Jud. Dist. Ct.,Texas 274th Judicial District Court,,,f
+texdistct276,texdistct,ST,Tex. 275th Jud. Dist. Ct.,Texas 275th Judicial District Court,,,f
+texdistct277,texdistct,ST,Tex. 276th Jud. Dist. Ct.,Texas 276th Judicial District Court,,,f
+texdistct278,texdistct,ST,Tex. 277th Jud. Dist. Ct.,Texas 277th Judicial District Court,,,f
+texdistct279,texdistct,ST,Tex. 278th Jud. Dist. Ct.,Texas 278th Judicial District Court,,,f
+texdistct28,texdistct,ST,Tex. 27th Jud. Dist. Ct.,Texas 27th Judicial District Court,,,f
+texdistct280,texdistct,ST,Tex. 279th Jud. Dist. Ct.,Texas 279th Judicial District Court,,,f
+texdistct281,texdistct,ST,Tex. 280th Jud. Dist. Ct.,Texas 280th Judicial District Court,,,f
+texdistct282,texdistct,ST,Tex. 281st Jud. Dist. Ct.,Texas 281st Judicial District Court,,,f
+texdistct283,texdistct,ST,Tex. 282nd Jud. Dist. Ct.,Texas 282nd Judicial District Court,,,f
+texdistct284,texdistct,ST,Tex. 283rd Jud. Dist. Ct.,Texas 283rd Judicial District Court,,,f
+texdistct285,texdistct,ST,Tex. 284th Jud. Dist. Ct.,Texas 284th Judicial District Court,,,f
+texdistct286,texdistct,ST,Tex. 285th Jud. Dist. Ct.,Texas 285th Judicial District Court,,,f
+texdistct287,texdistct,ST,Tex. 286th Jud. Dist. Ct.,Texas 286th Judicial District Court,,,f
+texdistct288,texdistct,ST,Tex. 287th Jud. Dist. Ct.,Texas 287th Judicial District Court,,,f
+texdistct289,texdistct,ST,Tex. 288th Jud. Dist. Ct.,Texas 288th Judicial District Court,,,f
+texdistct29,texdistct,ST,Tex. 28th Jud. Dist. Ct.,Texas 28th Judicial District Court,,,f
+texdistct290,texdistct,ST,Tex. 289th Jud. Dist. Ct.,Texas 289th Judicial District Court,,,f
+texdistct291,texdistct,ST,Tex. 290th Jud. Dist. Ct.,Texas 290th Judicial District Court,,,f
+texdistct292,texdistct,ST,Tex. 291st Jud. Dist. Ct.,Texas 291st Judicial District Court,,,f
+texdistct293,texdistct,ST,Tex. 292nd Jud. Dist. Ct.,Texas 292nd Judicial District Court,,,f
+texdistct294,texdistct,ST,Tex. 293rd Jud. Dist. Ct.,Texas 293rd Judicial District Court,,,f
+texdistct295,texdistct,ST,Tex. 294th Jud. Dist. Ct.,Texas 294th Judicial District Court,,,f
+texdistct296,texdistct,ST,Tex. 295th Jud. Dist. Ct.,Texas 295th Judicial District Court,,,f
+texdistct297,texdistct,ST,Tex. 296th Jud. Dist. Ct.,Texas 296th Judicial District Court,,,f
+texdistct298,texdistct,ST,Tex. 297th Jud. Dist. Ct.,Texas 297th Judicial District Court,,,f
+texdistct299,texdistct,ST,Tex. 298th Jud. Dist. Ct.,Texas 298th Judicial District Court,,,f
+texdistct3,texdistct,ST,Tex. 2nd Jud. Dist. Ct.,Texas 2nd Judicial District Court,,,f
+texdistct30,texdistct,ST,Tex. 29th Jud. Dist. Ct.,Texas 29th Judicial District Court,,,f
+texdistct300,texdistct,ST,Tex. 299th Jud. Dist. Ct.,Texas 299th Judicial District Court,,,f
+texdistct301,texdistct,ST,Tex. 300th Jud. Dist. Ct.,Texas 300th Judicial District Court,,,f
+texdistct302,texdistct,ST,Tex. 301st Jud. Dist. Ct.,Texas 301st Judicial District Court,,,f
+texdistct303,texdistct,ST,Tex. 302nd Jud. Dist. Ct.,Texas 302nd Judicial District Court,,,f
+texdistct304,texdistct,ST,Tex. 303rd Jud. Dist. Ct.,Texas 303rd Judicial District Court,,,f
+texdistct305,texdistct,ST,Tex. 304th Jud. Dist. Ct.,Texas 304th Judicial District Court,,,f
+texdistct306,texdistct,ST,Tex. 305th Jud. Dist. Ct.,Texas 305th Judicial District Court,,,f
+texdistct307,texdistct,ST,Tex. 306th Jud. Dist. Ct.,Texas 306th Judicial District Court,,,f
+texdistct308,texdistct,ST,Tex. 307th Jud. Dist. Ct.,Texas 307th Judicial District Court,,,f
+texdistct309,texdistct,ST,Tex. 308th Jud. Dist. Ct.,Texas 308th Judicial District Court,,,f
+texdistct31,texdistct,ST,Tex. 30th Jud. Dist. Ct.,Texas 30th Judicial District Court,,,f
+texdistct310,texdistct,ST,Tex. 309th Jud. Dist. Ct.,Texas 309th Judicial District Court,,,f
+texdistct311,texdistct,ST,Tex. 310th Jud. Dist. Ct.,Texas 310th Judicial District Court,,,f
+texdistct312,texdistct,ST,Tex. 311th Jud. Dist. Ct.,Texas 311th Judicial District Court,,,f
+texdistct313,texdistct,ST,Tex. 312th Jud. Dist. Ct.,Texas 312th Judicial District Court,,,f
+texdistct314,texdistct,ST,Tex. 313th Jud. Dist. Ct.,Texas 313th Judicial District Court,,,f
+texdistct315,texdistct,ST,Tex. 314th Jud. Dist. Ct.,Texas 314th Judicial District Court,,,f
+texdistct316,texdistct,ST,Tex. 315th Jud. Dist. Ct.,Texas 315th Judicial District Court,,,f
+texdistct317,texdistct,ST,Tex. 316th Jud. Dist. Ct.,Texas 316th Judicial District Court,,,f
+texdistct318,texdistct,ST,Tex. 317th Jud. Dist. Ct.,Texas 317th Judicial District Court,,,f
+texdistct319,texdistct,ST,Tex. 318th Jud. Dist. Ct.,Texas 318th Judicial District Court,,,f
+texdistct32,texdistct,ST,Tex. 31st Jud. Dist. Ct.,Texas 31st Judicial District Court,,,f
+texdistct320,texdistct,ST,Tex. 319th Jud. Dist. Ct.,Texas 319th Judicial District Court,,,f
+texdistct321,texdistct,ST,Tex. 320th Jud. Dist. Ct.,Texas 320th Judicial District Court,,,f
+texdistct322,texdistct,ST,Tex. 321st Jud. Dist. Ct.,Texas 321st Judicial District Court,,,f
+texdistct323,texdistct,ST,Tex. 322nd Jud. Dist. Ct.,Texas 322nd Judicial District Court,,,f
+texdistct324,texdistct,ST,Tex. 323rd Jud. Dist. Ct.,Texas 323rd Judicial District Court,,,f
+texdistct325,texdistct,ST,Tex. 324th Jud. Dist. Ct.,Texas 324th Judicial District Court,,,f
+texdistct326,texdistct,ST,Tex. 325th Jud. Dist. Ct.,Texas 325th Judicial District Court,,,f
+texdistct327,texdistct,ST,Tex. 326th Jud. Dist. Ct.,Texas 326th Judicial District Court,,,f
+texdistct328,texdistct,ST,Tex. 327th Jud. Dist. Ct.,Texas 327th Judicial District Court,,,f
+texdistct329,texdistct,ST,Tex. 328th Jud. Dist. Ct.,Texas 328th Judicial District Court,,,f
+texdistct33,texdistct,ST,Tex. 32nd Jud. Dist. Ct.,Texas 32nd Judicial District Court,,,f
+texdistct330,texdistct,ST,Tex. 329th Jud. Dist. Ct.,Texas 329th Judicial District Court,,,f
+texdistct331,texdistct,ST,Tex. 330th Jud. Dist. Ct.,Texas 330th Judicial District Court,,,f
+texdistct332,texdistct,ST,Tex. 331st Jud. Dist. Ct.,Texas 331st Judicial District Court,,,f
+texdistct333,texdistct,ST,Tex. 332nd Jud. Dist. Ct.,Texas 332nd Judicial District Court,,,f
+texdistct334,texdistct,ST,Tex. 333rd Jud. Dist. Ct.,Texas 333rd Judicial District Court,,,f
+texdistct335,texdistct,ST,Tex. 334th Jud. Dist. Ct.,Texas 334th Judicial District Court,,,f
+texdistct336,texdistct,ST,Tex. 335th Jud. Dist. Ct.,Texas 335th Judicial District Court,,,f
+texdistct337,texdistct,ST,Tex. 336th Jud. Dist. Ct.,Texas 336th Judicial District Court,,,f
+texdistct338,texdistct,ST,Tex. 337th Jud. Dist. Ct.,Texas 337th Judicial District Court,,,f
+texdistct339,texdistct,ST,Tex. 338th Jud. Dist. Ct.,Texas 338th Judicial District Court,,,f
+texdistct34,texdistct,ST,Tex. 33rd Jud. Dist. Ct.,Texas 33rd Judicial District Court,,,f
+texdistct340,texdistct,ST,Tex. 339th Jud. Dist. Ct.,Texas 339th Judicial District Court,,,f
+texdistct341,texdistct,ST,Tex. 340th Jud. Dist. Ct.,Texas 340th Judicial District Court,,,f
+texdistct342,texdistct,ST,Tex. 341st Jud. Dist. Ct.,Texas 341st Judicial District Court,,,f
+texdistct343,texdistct,ST,Tex. 342nd Jud. Dist. Ct.,Texas 342nd Judicial District Court,,,f
+texdistct344,texdistct,ST,Tex. 343rd Jud. Dist. Ct.,Texas 343rd Judicial District Court,,,f
+texdistct345,texdistct,ST,Tex. 344th Jud. Dist. Ct.,Texas 344th Judicial District Court,,,f
+texdistct346,texdistct,ST,Tex. 345th Jud. Dist. Ct.,Texas 345th Judicial District Court,,,f
+texdistct347,texdistct,ST,Tex. 346th Jud. Dist. Ct.,Texas 346th Judicial District Court,,,f
+texdistct348,texdistct,ST,Tex. 347th Jud. Dist. Ct.,Texas 347th Judicial District Court,,,f
+texdistct349,texdistct,ST,Tex. 348th Jud. Dist. Ct.,Texas 348th Judicial District Court,,,f
+texdistct35,texdistct,ST,Tex. 34th Jud. Dist. Ct.,Texas 34th Judicial District Court,,,f
+texdistct350,texdistct,ST,Tex. 349th Jud. Dist. Ct.,Texas 349th Judicial District Court,,,f
+texdistct351,texdistct,ST,Tex. 350th Jud. Dist. Ct.,Texas 350th Judicial District Court,,,f
+texdistct352,texdistct,ST,Tex. 351st Jud. Dist. Ct.,Texas 351st Judicial District Court,,,f
+texdistct353,texdistct,ST,Tex. 352nd Jud. Dist. Ct.,Texas 352nd Judicial District Court,,,f
+texdistct354,texdistct,ST,Tex. 353rd Jud. Dist. Ct.,Texas 353rd Judicial District Court,,,f
+texdistct355,texdistct,ST,Tex. 354th Jud. Dist. Ct.,Texas 354th Judicial District Court,,,f
+texdistct356,texdistct,ST,Tex. 355th Jud. Dist. Ct.,Texas 355th Judicial District Court,,,f
+texdistct357,texdistct,ST,Tex. 356th Jud. Dist. Ct.,Texas 356th Judicial District Court,,,f
+texdistct358,texdistct,ST,Tex. 357th Jud. Dist. Ct.,Texas 357th Judicial District Court,,,f
+texdistct359,texdistct,ST,Tex. 358th Jud. Dist. Ct.,Texas 358th Judicial District Court,,,f
+texdistct36,texdistct,ST,Tex. 35th Jud. Dist. Ct.,Texas 35th Judicial District Court,,,f
+texdistct360,texdistct,ST,Tex. 359th Jud. Dist. Ct.,Texas 359th Judicial District Court,,,f
+texdistct361,texdistct,ST,Tex. 360th Jud. Dist. Ct.,Texas 360th Judicial District Court,,,f
+texdistct362,texdistct,ST,Tex. 361st Jud. Dist. Ct.,Texas 361st Judicial District Court,,,f
+texdistct363,texdistct,ST,Tex. 362nd Jud. Dist. Ct.,Texas 362nd Judicial District Court,,,f
+texdistct364,texdistct,ST,Tex. 363rd Jud. Dist. Ct.,Texas 363rd Judicial District Court,,,f
+texdistct365,texdistct,ST,Tex. 364th Jud. Dist. Ct.,Texas 364th Judicial District Court,,,f
+texdistct366,texdistct,ST,Tex. 365th Jud. Dist. Ct.,Texas 365th Judicial District Court,,,f
+texdistct367,texdistct,ST,Tex. 366th Jud. Dist. Ct.,Texas 366th Judicial District Court,,,f
+texdistct368,texdistct,ST,Tex. 367th Jud. Dist. Ct.,Texas 367th Judicial District Court,,,f
+texdistct369,texdistct,ST,Tex. 368th Jud. Dist. Ct.,Texas 368th Judicial District Court,,,f
+texdistct37,texdistct,ST,Tex. 36th Jud. Dist. Ct.,Texas 36th Judicial District Court,,,f
+texdistct370,texdistct,ST,Tex. 369th Jud. Dist. Ct.,Texas 369th Judicial District Court,,,f
+texdistct371,texdistct,ST,Tex. 370th Jud. Dist. Ct.,Texas 370th Judicial District Court,,,f
+texdistct372,texdistct,ST,Tex. 371st Jud. Dist. Ct.,Texas 371st Judicial District Court,,,f
+texdistct373,texdistct,ST,Tex. 372nd Jud. Dist. Ct.,Texas 372nd Judicial District Court,,,f
+texdistct374,texdistct,ST,Tex. 373rd Jud. Dist. Ct.,Texas 373rd Judicial District Court,,,f
+texdistct375,texdistct,ST,Tex. 374th Jud. Dist. Ct.,Texas 374th Judicial District Court,,,f
+texdistct376,texdistct,ST,Tex. 375th Jud. Dist. Ct.,Texas 375th Judicial District Court,,,f
+texdistct377,texdistct,ST,Tex. 376th Jud. Dist. Ct.,Texas 376th Judicial District Court,,,f
+texdistct378,texdistct,ST,Tex. 377th Jud. Dist. Ct.,Texas 377th Judicial District Court,,,f
+texdistct379,texdistct,ST,Tex. 378th Jud. Dist. Ct.,Texas 378th Judicial District Court,,,f
+texdistct38,texdistct,ST,Tex. 37th Jud. Dist. Ct.,Texas 37th Judicial District Court,,,f
+texdistct380,texdistct,ST,Tex. 379th Jud. Dist. Ct.,Texas 379th Judicial District Court,,,f
+texdistct381,texdistct,ST,Tex. 380th Jud. Dist. Ct.,Texas 380th Judicial District Court,,,f
+texdistct382,texdistct,ST,Tex. 381st Jud. Dist. Ct.,Texas 381st Judicial District Court,,,f
+texdistct383,texdistct,ST,Tex. 382nd Jud. Dist. Ct.,Texas 382nd Judicial District Court,,,f
+texdistct384,texdistct,ST,Tex. 383rd Jud. Dist. Ct.,Texas 383rd Judicial District Court,,,f
+texdistct385,texdistct,ST,Tex. 384th Jud. Dist. Ct.,Texas 384th Judicial District Court,,,f
+texdistct386,texdistct,ST,Tex. 385th Jud. Dist. Ct.,Texas 385th Judicial District Court,,,f
+texdistct387,texdistct,ST,Tex. 386th Jud. Dist. Ct.,Texas 386th Judicial District Court,,,f
+texdistct388,texdistct,ST,Tex. 387th Jud. Dist. Ct.,Texas 387th Judicial District Court,,,f
+texdistct389,texdistct,ST,Tex. 388th Jud. Dist. Ct.,Texas 388th Judicial District Court,,,f
+texdistct39,texdistct,ST,Tex. 38th Jud. Dist. Ct.,Texas 38th Judicial District Court,,,f
+texdistct390,texdistct,ST,Tex. 389th Jud. Dist. Ct.,Texas 389th Judicial District Court,,,f
+texdistct391,texdistct,ST,Tex. 390th Jud. Dist. Ct.,Texas 390th Judicial District Court,,,f
+texdistct392,texdistct,ST,Tex. 391st Jud. Dist. Ct.,Texas 391st Judicial District Court,,,f
+texdistct393,texdistct,ST,Tex. 392nd Jud. Dist. Ct.,Texas 392nd Judicial District Court,,,f
+texdistct394,texdistct,ST,Tex. 393rd Jud. Dist. Ct.,Texas 393rd Judicial District Court,,,f
+texdistct395,texdistct,ST,Tex. 394th Jud. Dist. Ct.,Texas 394th Judicial District Court,,,f
+texdistct396,texdistct,ST,Tex. 395th Jud. Dist. Ct.,Texas 395th Judicial District Court,,,f
+texdistct397,texdistct,ST,Tex. 396th Jud. Dist. Ct.,Texas 396th Judicial District Court,,,f
+texdistct398,texdistct,ST,Tex. 397th Jud. Dist. Ct.,Texas 397th Judicial District Court,,,f
+texdistct399,texdistct,ST,Tex. 398th Jud. Dist. Ct.,Texas 398th Judicial District Court,,,f
+texdistct4,texdistct,ST,Tex. 3rd Jud. Dist. Ct.,Texas 3rd Judicial District Court,,,f
+texdistct40,texdistct,ST,Tex. 39th Jud. Dist. Ct.,Texas 39th Judicial District Court,,,f
+texdistct400,texdistct,ST,Tex. 399th Jud. Dist. Ct.,Texas 399th Judicial District Court,,,f
+texdistct401,texdistct,ST,Tex. 400th Jud. Dist. Ct.,Texas 400th Judicial District Court,,,f
+texdistct402,texdistct,ST,Tex. 401st Jud. Dist. Ct.,Texas 401st Judicial District Court,,,f
+texdistct403,texdistct,ST,Tex. 402nd Jud. Dist. Ct.,Texas 402nd Judicial District Court,,,f
+texdistct404,texdistct,ST,Tex. 403rd Jud. Dist. Ct.,Texas 403rd Judicial District Court,,,f
+texdistct405,texdistct,ST,Tex. 404th Jud. Dist. Ct.,Texas 404th Judicial District Court,,,f
+texdistct406,texdistct,ST,Tex. 405th Jud. Dist. Ct.,Texas 405th Judicial District Court,,,f
+texdistct407,texdistct,ST,Tex. 406th Jud. Dist. Ct.,Texas 406th Judicial District Court,,,f
+texdistct408,texdistct,ST,Tex. 407th Jud. Dist. Ct.,Texas 407th Judicial District Court,,,f
+texdistct409,texdistct,ST,Tex. 408th Jud. Dist. Ct.,Texas 408th Judicial District Court,,,f
+texdistct41,texdistct,ST,Tex. 40th Jud. Dist. Ct.,Texas 40th Judicial District Court,,,f
+texdistct410,texdistct,ST,Tex. 409th Jud. Dist. Ct.,Texas 409th Judicial District Court,,,f
+texdistct411,texdistct,ST,Tex. 410th Jud. Dist. Ct.,Texas 410th Judicial District Court,,,f
+texdistct412,texdistct,ST,Tex. 411th Jud. Dist. Ct.,Texas 411th Judicial District Court,,,f
+texdistct413,texdistct,ST,Tex. 412th Jud. Dist. Ct.,Texas 412th Judicial District Court,,,f
+texdistct414,texdistct,ST,Tex. 413th Jud. Dist. Ct.,Texas 413th Judicial District Court,,,f
+texdistct415,texdistct,ST,Tex. 414th Jud. Dist. Ct.,Texas 414th Judicial District Court,,,f
+texdistct416,texdistct,ST,Tex. 415th Jud. Dist. Ct.,Texas 415th Judicial District Court,,,f
+texdistct417,texdistct,ST,Tex. 416th Jud. Dist. Ct.,Texas 416th Judicial District Court,,,f
+texdistct418,texdistct,ST,Tex. 417th Jud. Dist. Ct.,Texas 417th Judicial District Court,,,f
+texdistct419,texdistct,ST,Tex. 418th Jud. Dist. Ct.,Texas 418th Judicial District Court,,,f
+texdistct42,texdistct,ST,Tex. 41st Jud. Dist. Ct.,Texas 41st Judicial District Court,,,f
+texdistct420,texdistct,ST,Tex. 419th Jud. Dist. Ct.,Texas 419th Judicial District Court,,,f
+texdistct421,texdistct,ST,Tex. 420th Jud. Dist. Ct.,Texas 420th Judicial District Court,,,f
+texdistct422,texdistct,ST,Tex. 421st Jud. Dist. Ct.,Texas 421st Judicial District Court,,,f
+texdistct423,texdistct,ST,Tex. 422nd Jud. Dist. Ct.,Texas 422nd Judicial District Court,,,f
+texdistct424,texdistct,ST,Tex. 423rd Jud. Dist. Ct.,Texas 423rd Judicial District Court,,,f
+texdistct425,texdistct,ST,Tex. 424th Jud. Dist. Ct.,Texas 424th Judicial District Court,,,f
+texdistct426,texdistct,ST,Tex. 425th Jud. Dist. Ct.,Texas 425th Judicial District Court,,,f
+texdistct427,texdistct,ST,Tex. 426th Jud. Dist. Ct.,Texas 426th Judicial District Court,,,f
+texdistct428,texdistct,ST,Tex. 427th Jud. Dist. Ct.,Texas 427th Judicial District Court,,,f
+texdistct429,texdistct,ST,Tex. 428th Jud. Dist. Ct.,Texas 428th Judicial District Court,,,f
+texdistct43,texdistct,ST,Tex. 42nd Jud. Dist. Ct.,Texas 42nd Judicial District Court,,,f
+texdistct430,texdistct,ST,Tex. 429th Jud. Dist. Ct.,Texas 429th Judicial District Court,,,f
+texdistct431,texdistct,ST,Tex. 430th Jud. Dist. Ct.,Texas 430th Judicial District Court,,,f
+texdistct432,texdistct,ST,Tex. 431st Jud. Dist. Ct.,Texas 431st Judicial District Court,,,f
+texdistct433,texdistct,ST,Tex. 432nd Jud. Dist. Ct.,Texas 432nd Judicial District Court,,,f
+texdistct434,texdistct,ST,Tex. 433rd Jud. Dist. Ct.,Texas 433rd Judicial District Court,,,f
+texdistct435,texdistct,ST,Tex. 434th Jud. Dist. Ct.,Texas 434th Judicial District Court,,,f
+texdistct436,texdistct,ST,Tex. 435th Jud. Dist. Ct.,Texas 435th Judicial District Court,,,f
+texdistct437,texdistct,ST,Tex. 436th Jud. Dist. Ct.,Texas 436th Judicial District Court,,,f
+texdistct438,texdistct,ST,Tex. 437th Jud. Dist. Ct.,Texas 437th Judicial District Court,,,f
+texdistct439,texdistct,ST,Tex. 438th Jud. Dist. Ct.,Texas 438th Judicial District Court,,,f
+texdistct44,texdistct,ST,Tex. 43rd Jud. Dist. Ct.,Texas 43rd Judicial District Court,,,f
+texdistct440,texdistct,ST,Tex. 439th Jud. Dist. Ct.,Texas 439th Judicial District Court,,,f
+texdistct441,texdistct,ST,Tex. 440th Jud. Dist. Ct.,Texas 440th Judicial District Court,,,f
+texdistct442,texdistct,ST,Tex. 441st Jud. Dist. Ct.,Texas 441st Judicial District Court,,,f
+texdistct443,texdistct,ST,Tex. 442nd Jud. Dist. Ct.,Texas 442nd Judicial District Court,,,f
+texdistct444,texdistct,ST,Tex. 443rd Jud. Dist. Ct.,Texas 443rd Judicial District Court,,,f
+texdistct445,texdistct,ST,Tex. 444th Jud. Dist. Ct.,Texas 444th Judicial District Court,,,f
+texdistct446,texdistct,ST,Tex. 445th Jud. Dist. Ct.,Texas 445th Judicial District Court,,,f
+texdistct447,texdistct,ST,Tex. 446th Jud. Dist. Ct.,Texas 446th Judicial District Court,,,f
+texdistct448,texdistct,ST,Tex. 447th Jud. Dist. Ct.,Texas 447th Judicial District Court,,,f
+texdistct449,texdistct,ST,Tex. 448th Jud. Dist. Ct.,Texas 448th Judicial District Court,,,f
+texdistct45,texdistct,ST,Tex. 44th Jud. Dist. Ct.,Texas 44th Judicial District Court,,,f
+texdistct450,texdistct,ST,Tex. 449th Jud. Dist. Ct.,Texas 449th Judicial District Court,,,f
+texdistct451,texdistct,ST,Tex. 450th Jud. Dist. Ct.,Texas 450th Judicial District Court,,,f
+texdistct452,texdistct,ST,Tex. 451st Jud. Dist. Ct.,Texas 451st Judicial District Court,,,f
+texdistct453,texdistct,ST,Tex. 452nd Jud. Dist. Ct.,Texas 452nd Judicial District Court,,,f
+texdistct454,texdistct,ST,Tex. 453rd Jud. Dist. Ct.,Texas 453rd Judicial District Court,,,f
+texdistct455,texdistct,ST,Tex. 454th Jud. Dist. Ct.,Texas 454th Judicial District Court,,,f
+texdistct456,texdistct,ST,Tex. 455th Jud. Dist. Ct.,Texas 455th Judicial District Court,,,f
+texdistct457,texdistct,ST,Tex. 456th Jud. Dist. Ct.,Texas 456th Judicial District Court,,,f
+texdistct458,texdistct,ST,Tex. 457th Jud. Dist. Ct.,Texas 457th Judicial District Court,,,f
+texdistct459,texdistct,ST,Tex. 458th Jud. Dist. Ct.,Texas 458th Judicial District Court,,,f
+texdistct46,texdistct,ST,Tex. 45th Jud. Dist. Ct.,Texas 45th Judicial District Court,,,f
+texdistct460,texdistct,ST,Tex. 459th Jud. Dist. Ct.,Texas 459th Judicial District Court,,,f
+texdistct461,texdistct,ST,Tex. 460th Jud. Dist. Ct.,Texas 460th Judicial District Court,,,f
+texdistct462,texdistct,ST,Tex. 461st Jud. Dist. Ct.,Texas 461st Judicial District Court,,,f
+texdistct463,texdistct,ST,Tex. 462nd Jud. Dist. Ct.,Texas 462nd Judicial District Court,,,f
+texdistct464,texdistct,ST,Tex. 463rd Jud. Dist. Ct.,Texas 463rd Judicial District Court,,,f
+texdistct465,texdistct,ST,Tex. 464th Jud. Dist. Ct.,Texas 464th Judicial District Court,,,f
+texdistct466,texdistct,ST,Tex. 465th Jud. Dist. Ct.,Texas 465th Judicial District Court,,,f
+texdistct467,texdistct,ST,Tex. 466th Jud. Dist. Ct.,Texas 466th Judicial District Court,,,f
+texdistct468,texdistct,ST,Tex. 467th Jud. Dist. Ct.,Texas 467th Judicial District Court,,,f
+texdistct469,texdistct,ST,Tex. 468th Jud. Dist. Ct.,Texas 468th Judicial District Court,,,f
+texdistct47,texdistct,ST,Tex. 46th Jud. Dist. Ct.,Texas 46th Judicial District Court,,,f
+texdistct470,texdistct,ST,Tex. 469th Jud. Dist. Ct.,Texas 469th Judicial District Court,,,f
+texdistct471,texdistct,ST,Tex. 470th Jud. Dist. Ct.,Texas 470th Judicial District Court,,,f
+texdistct472,texdistct,ST,Tex. 471st Jud. Dist. Ct.,Texas 471st Judicial District Court,,,f
+texdistct473,texdistct,ST,Tex. 472nd Jud. Dist. Ct.,Texas 472nd Judicial District Court,,,f
+texdistct474,texdistct,ST,Tex. 473rd Jud. Dist. Ct.,Texas 473rd Judicial District Court,,,f
+texdistct475,texdistct,ST,Tex. 474th Jud. Dist. Ct.,Texas 474th Judicial District Court,,,f
+texdistct476,texdistct,ST,Tex. 475th Jud. Dist. Ct.,Texas 475th Judicial District Court,,,f
+texdistct477,texdistct,ST,Tex. 476th Jud. Dist. Ct.,Texas 476th Judicial District Court,,,f
+texdistct478,texdistct,ST,Tex. 477th Jud. Dist. Ct.,Texas 477th Judicial District Court,,,f
+texdistct479,texdistct,ST,Tex. 478th Jud. Dist. Ct.,Texas 478th Judicial District Court,,,f
+texdistct48,texdistct,ST,Tex. 47th Jud. Dist. Ct.,Texas 47th Judicial District Court,,,f
+texdistct480,texdistct,ST,Tex. 479th Jud. Dist. Ct.,Texas 479th Judicial District Court,,,f
+texdistct481,texdistct,ST,Tex. 480th Jud. Dist. Ct.,Texas 480th Judicial District Court,,,f
+texdistct482,texdistct,ST,Tex. 481st Jud. Dist. Ct.,Texas 481st Judicial District Court,,,f
+texdistct483,texdistct,ST,Tex. 482nd Jud. Dist. Ct.,Texas 482nd Judicial District Court,,,f
+texdistct484,texdistct,ST,Tex. 483rd Jud. Dist. Ct.,Texas 483rd Judicial District Court,,,f
+texdistct485,texdistct,ST,Tex. 484th Jud. Dist. Ct.,Texas 484th Judicial District Court,,,f
+texdistct486,texdistct,ST,Tex. 485th Jud. Dist. Ct.,Texas 485th Judicial District Court,,,f
+texdistct487,texdistct,ST,Tex. 486th Jud. Dist. Ct.,Texas 486th Judicial District Court,,,f
+texdistct488,texdistct,ST,Tex. 487th Jud. Dist. Ct.,Texas 487th Judicial District Court,,,f
+texdistct489,texdistct,ST,Tex. 488th Jud. Dist. Ct.,Texas 488th Judicial District Court,,,f
+texdistct49,texdistct,ST,Tex. 48th Jud. Dist. Ct.,Texas 48th Judicial District Court,,,f
+texdistct490,texdistct,ST,Tex. 489th Jud. Dist. Ct.,Texas 489th Judicial District Court,,,f
+texdistct491,texdistct,ST,Tex. 490th Jud. Dist. Ct.,Texas 490th Judicial District Court,,,f
+texdistct492,texdistct,ST,Tex. 491st Jud. Dist. Ct.,Texas 491st Judicial District Court,,,f
+texdistct493,texdistct,ST,Tex. 492nd Jud. Dist. Ct.,Texas 492nd Judicial District Court,,,f
+texdistct494,texdistct,ST,Tex. 493rd Jud. Dist. Ct.,Texas 493rd Judicial District Court,,,f
+texdistct495,texdistct,ST,Tex. 494th Jud. Dist. Ct.,Texas 494th Judicial District Court,,,f
+texdistct496,texdistct,ST,Tex. 495th Jud. Dist. Ct.,Texas 495th Judicial District Court,,,f
+texdistct497,texdistct,ST,Tex. 496th Jud. Dist. Ct.,Texas 496th Judicial District Court,,,f
+texdistct498,texdistct,ST,Tex. 497th Jud. Dist. Ct.,Texas 497th Judicial District Court,,,f
+texdistct499,texdistct,ST,Tex. 498th Jud. Dist. Ct.,Texas 498th Judicial District Court,,,f
+texdistct5,texdistct,ST,Tex. 4th Jud. Dist. Ct.,Texas 4th Judicial District Court,,,f
+texdistct50,texdistct,ST,Tex. 49th Jud. Dist. Ct.,Texas 49th Judicial District Court,,,f
+texdistct500,texdistct,ST,Tex. 499th Jud. Dist. Ct.,Texas 499th Judicial District Court,,,f
+texdistct501,texdistct,ST,Tex. 500th Jud. Dist. Ct.,Texas 500th Judicial District Court,,,f
+texdistct502,texdistct,ST,Tex. 501st Jud. Dist. Ct.,Texas 501st Judicial District Court,,,f
+texdistct503,texdistct,ST,Tex. 502nd Jud. Dist. Ct.,Texas 502nd Judicial District Court,,,f
+texdistct504,texdistct,ST,Tex. 503rd Jud. Dist. Ct.,Texas 503rd Judicial District Court,,,f
+texdistct505,texdistct,ST,Tex. 504th Jud. Dist. Ct.,Texas 504th Judicial District Court,,,f
+texdistct506,texdistct,ST,Tex. 505th Jud. Dist. Ct.,Texas 505th Judicial District Court,,,f
+texdistct507,texdistct,ST,Tex. 506th Jud. Dist. Ct.,Texas 506th Judicial District Court,,,f
+texdistct508,texdistct,ST,Tex. 507th Jud. Dist. Ct.,Texas 507th Judicial District Court,,,f
+texdistct51,texdistct,ST,Tex. 50th Jud. Dist. Ct.,Texas 50th Judicial District Court,,,f
+texdistct52,texdistct,ST,Tex. 51st Jud. Dist. Ct.,Texas 51st Judicial District Court,,,f
+texdistct53,texdistct,ST,Tex. 52nd Jud. Dist. Ct.,Texas 52nd Judicial District Court,,,f
+texdistct54,texdistct,ST,Tex. 53rd Jud. Dist. Ct.,Texas 53rd Judicial District Court,,,f
+texdistct55,texdistct,ST,Tex. 54th Jud. Dist. Ct.,Texas 54th Judicial District Court,,,f
+texdistct56,texdistct,ST,Tex. 55th Jud. Dist. Ct.,Texas 55th Judicial District Court,,,f
+texdistct57,texdistct,ST,Tex. 56th Jud. Dist. Ct.,Texas 56th Judicial District Court,,,f
+texdistct58,texdistct,ST,Tex. 57th Jud. Dist. Ct.,Texas 57th Judicial District Court,,,f
+texdistct59,texdistct,ST,Tex. 58th Jud. Dist. Ct.,Texas 58th Judicial District Court,,,f
+texdistct6,texdistct,ST,Tex. 5th Jud. Dist. Ct.,Texas 5th Judicial District Court,,,f
+texdistct60,texdistct,ST,Tex. 59th Jud. Dist. Ct.,Texas 59th Judicial District Court,,,f
+texdistct61,texdistct,ST,Tex. 60th Jud. Dist. Ct.,Texas 60th Judicial District Court,,,f
+texdistct62,texdistct,ST,Tex. 61st Jud. Dist. Ct.,Texas 61st Judicial District Court,,,f
+texdistct63,texdistct,ST,Tex. 62nd Jud. Dist. Ct.,Texas 62nd Judicial District Court,,,f
+texdistct64,texdistct,ST,Tex. 63rd Jud. Dist. Ct.,Texas 63rd Judicial District Court,,,f
+texdistct65,texdistct,ST,Tex. 64th Jud. Dist. Ct.,Texas 64th Judicial District Court,,,f
+texdistct66,texdistct,ST,Tex. 65th Jud. Dist. Ct.,Texas 65th Judicial District Court,,,f
+texdistct67,texdistct,ST,Tex. 66th Jud. Dist. Ct.,Texas 66th Judicial District Court,,,f
+texdistct68,texdistct,ST,Tex. 67th Jud. Dist. Ct.,Texas 67th Judicial District Court,,,f
+texdistct69,texdistct,ST,Tex. 68th Jud. Dist. Ct.,Texas 68th Judicial District Court,,,f
+texdistct7,texdistct,ST,Tex. 6th Jud. Dist. Ct.,Texas 6th Judicial District Court,,,f
+texdistct70,texdistct,ST,Tex. 69th Jud. Dist. Ct.,Texas 69th Judicial District Court,,,f
+texdistct71,texdistct,ST,Tex. 70th Jud. Dist. Ct.,Texas 70th Judicial District Court,,,f
+texdistct72,texdistct,ST,Tex. 71st Jud. Dist. Ct.,Texas 71st Judicial District Court,,,f
+texdistct73,texdistct,ST,Tex. 72nd Jud. Dist. Ct.,Texas 72nd Judicial District Court,,,f
+texdistct74,texdistct,ST,Tex. 73rd Jud. Dist. Ct.,Texas 73rd Judicial District Court,,,f
+texdistct75,texdistct,ST,Tex. 74th Jud. Dist. Ct.,Texas 74th Judicial District Court,,,f
+texdistct76,texdistct,ST,Tex. 75th Jud. Dist. Ct.,Texas 75th Judicial District Court,,,f
+texdistct77,texdistct,ST,Tex. 76th Jud. Dist. Ct.,Texas 76th Judicial District Court,,,f
+texdistct78,texdistct,ST,Tex. 77th Jud. Dist. Ct.,Texas 77th Judicial District Court,,,f
+texdistct79,texdistct,ST,Tex. 78th Jud. Dist. Ct.,Texas 78th Judicial District Court,,,f
+texdistct8,texdistct,ST,Tex. 7th Jud. Dist. Ct.,Texas 7th Judicial District Court,,,f
+texdistct80,texdistct,ST,Tex. 79th Jud. Dist. Ct.,Texas 79th Judicial District Court,,,f
+texdistct81,texdistct,ST,Tex. 80th Jud. Dist. Ct.,Texas 80th Judicial District Court,,,f
+texdistct82,texdistct,ST,Tex. 81st Jud. Dist. Ct.,Texas 81st Judicial District Court,,,f
+texdistct83,texdistct,ST,Tex. 82nd Jud. Dist. Ct.,Texas 82nd Judicial District Court,,,f
+texdistct84,texdistct,ST,Tex. 83rd Jud. Dist. Ct.,Texas 83rd Judicial District Court,,,f
+texdistct85,texdistct,ST,Tex. 84th Jud. Dist. Ct.,Texas 84th Judicial District Court,,,f
+texdistct86,texdistct,ST,Tex. 85th Jud. Dist. Ct.,Texas 85th Judicial District Court,,,f
+texdistct87,texdistct,ST,Tex. 86th Jud. Dist. Ct.,Texas 86th Judicial District Court,,,f
+texdistct88,texdistct,ST,Tex. 87th Jud. Dist. Ct.,Texas 87th Judicial District Court,,,f
+texdistct89,texdistct,ST,Tex. 88th Jud. Dist. Ct.,Texas 88th Judicial District Court,,,f
+texdistct9,texdistct,ST,Tex. 8th Jud. Dist. Ct.,Texas 8th Judicial District Court,,,f
+texdistct90,texdistct,ST,Tex. 89th Jud. Dist. Ct.,Texas 89th Judicial District Court,,,f
+texdistct91,texdistct,ST,Tex. 90th Jud. Dist. Ct.,Texas 90th Judicial District Court,,,f
+texdistct92,texdistct,ST,Tex. 91st Jud. Dist. Ct.,Texas 91st Judicial District Court,,,f
+texdistct93,texdistct,ST,Tex. 92nd Jud. Dist. Ct.,Texas 92nd Judicial District Court,,,f
+texdistct94,texdistct,ST,Tex. 93rd Jud. Dist. Ct.,Texas 93rd Judicial District Court,,,f
+texdistct95,texdistct,ST,Tex. 94th Jud. Dist. Ct.,Texas 94th Judicial District Court,,,f
+texdistct96,texdistct,ST,Tex. 95th Jud. Dist. Ct.,Texas 95th Judicial District Court,,,f
+texdistct97,texdistct,ST,Tex. 96th Jud. Dist. Ct.,Texas 96th Judicial District Court,,,f
+texdistct98,texdistct,ST,Tex. 97th Jud. Dist. Ct.,Texas 97th Judicial District Court,,,f
+texdistct99,texdistct,ST,Tex. 98th Jud. Dist. Ct.,Texas 98th Judicial District Court,,,f
+texjpml,,SA,Texas Judicial Panel on Multidistrict Litigation,Texas Judicial Panel on Multidistrict Litigation,,,t
+texprobct,,ST,Tex. Prob. Ct.,Texas Probate Court,,,f
+texprobct1,,ST,"Tex. Prob. Ct., Dallas No. 2","Texas Probate Court, Dallas No. 2",,,f
+texreview,,SS,Texas Special Court of Review,Texas Special Court of Review,,,t
+texrevtrib,,SS,Texas Court of Review Tribunal,Texas Court of Review Tribunal,,,f
+txctapp1,texapp,SA,"Tex. App. Ct., 1st Dist. (Houston)","Texas Court of Appeals, 1st District (Houston)",,,f
+txctapp10,texapp,SA,"Tex. App. Ct., 10th Dist. (Waco)","Texas Court of Appeals, 10th District (Waco)",,,f
+txctapp11,texapp,SA,"Tex. App. Ct., 11th Dist. (Eastland)","Texas Court of Appeals, 11th District (Eastland)",,,f
+txctapp12,texapp,SA,"Tex. App. Ct., 12th Dist. (Tyler)","Texas Court of Appeals, 12th District (Tyler)",,,f
+txctapp13,texapp,SA,"Tex. App. Ct., 13th Dist.","Texas Court of Appeals, 13th District",,,f
+txctapp13A,texapp,SA,"Tex. App. Ct., 13th Dist. (Corpus Christi)","Texas Court of Appeals, 13th District (Corpus Christi)",,,f
+txctapp13B,texapp,SA,"Tex. App. Ct., 13th Dist. (Edinburg)","Texas Court of Appeals, 13th District (Edinburg)",,,f
+txctapp14,texapp,SA,"Tex. App. Ct., 14th Dist. (Houston)","Texas Court of Appeals, 14th District (Houston)",,,f
+txctapp15,texapp,SA,"Tex. App. Ct., 15th Dist.","Texas Court of Appeals, 15th District",,,f
+txctapp2,texapp,SA,"Tex. App. Ct., 2nd Dist. (Fort Worth)","Texas Court of Appeals, 2nd District (Fort Worth)",,,f
+txctapp3,texapp,SA,"Tex. App. Ct., 3rd Dist. (Austin)","Texas Court of Appeals, 3rd District (Austin)",,,f
+txctapp4,texapp,SA,"Tex. App. Ct., 4th Dist. (San Antonio)","Texas Court of Appeals, 4th District (San Antonio)",,,f
+txctapp5,texapp,SA,"Tex. App. Ct., 5th Dist. (Dallas)","Texas Court of Appeals, 5th District (Dallas)",,,f
+txctapp6,texapp,SA,"Tex. App. Ct., 6th Dist. (Texarkana)","Texas Court of Appeals, 6th District (Texarkana)",,,f
+txctapp7,texapp,SA,"Tex. App. Ct., 7th Dist. (Amarillo)","Texas Court of Appeals, 7th District (Amarillo)",,,f
+txctapp8,texapp,SA,"Tex. App. Ct., 8th Dist. (El Paso)","Texas Court of Appeals, 8th District (El Paso)",,,f
+txctapp9,texapp,SA,"Tex. App. Ct., 9th Dist. (Beaumont)","Texas Court of Appeals, 9th District (Beaumont)",,,f

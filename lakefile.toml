@@ -1,0 +1,11 @@
+name = "lean-caselaw"
+version = "0.1.0"
+defaultTargets = ["Caselaw"]
+
+[[require]]
+name = "lean-law-core"
+git = "https://github.com/CarterCole/lean-law-core"
+rev = "main"
+
+[[lean_lib]]
+name = "Caselaw"

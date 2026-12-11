@@ -1,0 +1,106 @@
+{
+  "courts": 703,
+  "cases": 635896,
+  "clusters_without_texas_docket": 0,
+  "opinions_in_texas_cases": 691439,
+  "citation_map_rows_read": 78404647,
+  "case_citations_texas_to_texas": 3769943,
+  "citations_from_texas_to_elsewhere": 598741,
+  "citations_within_one_case_dropped": 12153,
+  "statute_citations": 1058090,
+  "cases_citing_a_statute": 191249,
+  "courts_by_cases": [
+    [
+      "texapp",
+      118905
+    ],
+    [
+      "texcrimapp",
+      73291
+    ],
+    [
+      "txctapp3",
+      46848
+    ],
+    [
+      "txctapp4",
+      44991
+    ],
+    [
+      "txctapp1",
+      39893
+    ],
+    [
+      "txctapp5",
+      38113
+    ],
+    [
+      "txctapp14",
+      35963
+    ],
+    [
+      "txctapp2",
+      34489
+    ],
+    [
+      "tex",
+      32139
+    ],
+    [
+      "txctapp13",
+      31165
+    ],
+    [
+      "txctapp7",
+      26477
+    ],
+    [
+      "texag",
+      23003
+    ],
+    [
+      "txctapp8",
+      18241
+    ],
+    [
+      "txctapp6",
+      16938
+    ],
+    [
+      "txctapp11",
+      13486
+    ],
+    [
+      "txctapp10",
+      13176
+    ],
+    [
+      "txctapp12",
+      12407
+    ],
+    [
+      "txctapp9",
+      10071
+    ],
+    [
+      "texcommnapp",
+      3584
+    ],
+    [
+      "txctapp15",
+      2534
+    ],
+    [
+      "texbizct",
+      124
+    ],
+    [
+      "texjpml",
+      49
+    ],
+    [
+      "texreview",
+      9
+    ]
+  ]
+}
