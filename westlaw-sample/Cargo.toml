@@ -1,0 +1,15 @@
+[package]
+name = "caselaw"
+version = "0.1.0"
+edition = "2021"
+description = "A small case-law research tool (citator, Cited With, statute notes, search, brief check) over CourtListener data as sliced by lean-caselaw"
+license = "MIT"
+
+[dependencies]
+csv = "1"
+flate2 = "1"
+regex = "1"
+serde_json = "1"
+
+[profile.release]
+opt-level = 3

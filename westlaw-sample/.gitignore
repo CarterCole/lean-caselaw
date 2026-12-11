@@ -1,0 +1,8 @@
+/target
+/site
+# made by `caselaw prep`, or read from ../data/<state>/
+data/*/edges.bin.gz
+data/*/cases.csv.gz
+data/*/courts.csv
+data/*/statute_citations.csv.gz
+data/*/summary.json
